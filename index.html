@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop — Магазин электроники</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>TechShop</h1>
+        <p>Магазин электроники</p>
+        <p class="favorites-header">Избранное (<span id="favorites-count">0</span>)</p>
+    </header>
+
+    <main>
+        <div class="catalog-controls">
+            <h2>Наши товары</h2>
+            <label class="filter-label">
+                <input type="checkbox" id="favorites-only">
+                Только избранное
+            </label>
+        </div>
+
+        <p id="favorites-empty" hidden>В избранном пока пусто</p>
+
+        <div class="catalog">
+            <article class="product product-card">
+                <div class="product-header">
+                    <button type="button" class="favorite-button" aria-label="В избранное" aria-pressed="false">♡</button>
+                </div>
+                <div class="product-image">🎧</div>
+                <h3>Беспроводные наушники</h3>
+                <p>Bluetooth, встроенный микрофон</p>
+                <p class="price">2 500 ₽</p>
+                <button class="btn-buy">Купить</button>
+                <button class="btn-details">Подробнее</button>
+                <button class="btn-delivery">Доставка</button>
+                <button class="btn-clear">Очистить</button>
+                <p class="message"></p>
+                <p class="info"></p>
+                <p class="delivery-info"></p>
+            </article>
+
+            <article class="product product-card">
+                <div class="product-header">
+                    <button type="button" class="favorite-button" aria-label="В избранное" aria-pressed="false">♡</button>
+                </div>
+                <div class="product-image">🖱️</div>
+                <h3>Беспроводная мышь</h3>
+                <p>Эргономичный корпус, тихие кнопки</p>
+                <p class="price">1 290 ₽</p>
+                <button class="btn-buy">Купить</button>
+                <button class="btn-details">Подробнее</button>
+                <button class="btn-delivery">Доставка</button>
+                <button class="btn-clear">Очистить</button>
+                <p class="message"></p>
+                <p class="info"></p>
+                <p class="delivery-info"></p>
+            </article>
+
+            <article class="product product-card">
+                <div class="product-header">
+                    <button type="button" class="favorite-button" aria-label="В избранное" aria-pressed="false">♡</button>
+                </div>
+                <div class="product-image">⌚</div>
+                <h3>Смарт-часы</h3>
+                <p>Пульсометр, защита от воды IP68</p>
+                <p class="price">4 900 ₽</p>
+                <button class="btn-buy">Купить</button>
+                <button class="btn-details">Подробнее</button>
+                <button class="btn-delivery">Доставка</button>
+                <button class="btn-clear">Очистить</button>
+                <p class="message"></p>
+                <p class="info"></p>
+                <p class="delivery-info"></p>
+            </article>
+        </div>
+    </main>
+
+</body>
+</html>
