@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f5fa;
+    color: #253247;
+}
+
+header {
+    background: #2457a7;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.favorites-header {
+    font-size: 18px;
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.15);
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.catalog-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.filter-label {
+    font-size: 16px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.catalog {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    width: 300px;
+    max-width: 100%;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000012;
+    text-align: center;
+    position: relative;
+}
+
+.product-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 8px;
+}
+
+.favorite-button {
+    background: transparent;
+    border: none;
+    outline: none;
+    font-family: "Segoe UI Symbol", "Apple Color Emoji", Arial, sans-serif;
+    font-size: 28px;
+    padding: 0;
+    margin: 0;
+    color: #667085;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.product-card.is-favorite .favorite-button {
+    color: #e11d48;
+}
+
+.product-card[hidden] {
+    display: none;
+}
+
+#favorites-empty {
+    text-align: center;
+    font-size: 18px;
+    color: #667085;
+    padding: 40px 0;
+}
+
+.product-image {
+    background: #eaf1ff;
+    font-size: 75px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.price {
+    color: #2457a7;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 4px;
+}
+
+.btn-buy {
+    background: #2457a7;
+    color: white;
+}
+
+.btn-details {
+    background: #eaf1ff;
+    color: #2457a7;
+}
+
+.message {
+    color: green;
+    font-weight: bold;
+}
+
+.info {
+    color: #667085;
+}
